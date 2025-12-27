@@ -1,0 +1,11 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "fallout_only_spawn",
+    "name": "Fallout Bright Nights - Pure Wasteland",
+    "authors": [ "Ayas" ],
+    "description": "Completely removes vanilla monsters (zombies, wildlife, nether creatures) and replaces them exclusively with Fallout fauna and enemies (Geckos, Deathclaws, Raiders, etc.) for a pure wasteland experience.",
+    "category": "rebalance",
+    "dependencies": [ "bn", "fallout_combined" ]
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "type": "monstergroup",
+    "name": "GROUP_ZOMBIE",
+    "default": "mon_fallout_ghoul",
+    "override": true,
+    "auto_total": true,
+    "monsters": [
+      { "monster": "mon_fallout_ghoul", "freq": 130, "cost_multiplier": 0, "pack_size": [ 1, 3 ] },
+      { "monster": "mon_fallout_ghoul_roamer", "freq": 15, "cost_multiplier": 1, "pack_size": [ 1, 2 ] },
+      { "monster": "mon_raider_lite", "freq": 65, "cost_multiplier": 1 },
+      { "monster": "mon_supmutant", "freq": 12, "cost_multiplier": 1 },
+      { "monster": "mon_lobotomite_a", "freq": 8, "cost_multiplier": 2 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_ZOMBIE_MID",
+    "default": "mon_fallout_ghoul_reaver",
+    "override": true,
+    "auto_total": true,
+    "monsters": [
+      { "monster": "mon_fallout_ghoul_reaver", "freq": 40, "cost_multiplier": 1 },
+      { "monster": "mon_radghoul", "freq": 20, "cost_multiplier": 2 },
+      { "monster": "mon_supmutant_brute_a", "freq": 25, "cost_multiplier": 3 },
+      { "monster": "mon_sup_nightkin", "freq": 10, "cost_multiplier": 4 },
+      { "monster": "mon_gun_raider", "freq": 30, "cost_multiplier": 2 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_ZOMBIE_FAT",
+    "default": "mon_supmutant",
+    "override": true,
+    "auto_total": true,
+    "monsters": [
+      { "monster": "mon_supmutant", "freq": 80, "cost_multiplier": 1 },
+      { "monster": "mon_sup_behemoth", "freq": 5, "cost_multiplier": 10 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_ZOMBIE_TOUGH",
+    "default": "mon_fallout_ghoul_roamer",
+    "override": true,
+    "auto_total": true,
+    "monsters": [
+      { "monster": "mon_fallout_ghoul_roamer", "freq": 60, "cost_multiplier": 1 },
+      { "monster": "mon_ghoul_raider", "freq": 30, "cost_multiplier": 2 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_FOREST",
+    "default": "mon_null",
+    "override": true,
+    "auto_total": true,
+    "monsters": [
+      { "monster": "mon_gecko", "freq": 20, "cost_multiplier": 0, "pack_size": [ 1, 3 ] },
+      { "monster": "mon_radscorpion", "freq": 12, "cost_multiplier": 10 },
+      { "monster": "mon_giant_mantis", "freq": 20, "cost_multiplier": 10 },
+      { "monster": "mon_yao_guai", "freq": 5, "cost_multiplier": 0 },
+      { "monster": "mon_deathclaw", "freq": 2, "cost_multiplier": 0 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_FIELD",
+    "default": "mon_null",
+    "override": true,
+    "auto_total": true,
+    "monsters": [
+      { "monster": "mon_gecko_young", "freq": 20, "cost_multiplier": 0 },
+      { "monster": "mon_ant", "freq": 15, "cost_multiplier": 5 },
+      { "monster": "mon_rat_mole_lesser", "freq": 10, "cost_multiplier": 2 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_RIVER",
+    "default": "mon_null",
+    "override": true,
+    "auto_total": true,
+    "monsters": [
+      { "monster": "mon_mirelurk", "freq": 30, "cost_multiplier": 3 },
+      { "monster": "mon_mirelurk_softshell", "freq": 25, "cost_multiplier": 3 },
+      { "monster": "mon_mirelurk_queen", "freq": 2, "cost_multiplier": 10 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_SWAMP",
+    "default": "mon_mirelurk",
+    "override": true,
+    "auto_total": true,
+    "monsters": [
+      { "monster": "mon_mirelurk", "freq": 30, "cost_multiplier": 3 },
+      { "monster": "mon_nukalurk", "freq": 5, "cost_multiplier": 5 },
+      { "monster": "mon_fo_spore_carrier", "freq": 15, "cost_multiplier": 1 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_NETHER",
+    "default": "mon_null",
+    "override": true,
+    "monsters": [
+       { "monster": "mon_fo_wanamingo", "freq": 50, "cost_multiplier": 5 },
+       { "monster": "mon_zeta_alien", "freq": 50, "cost_multiplier": 5 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_NETHER_CREATURES",
+    "default": "mon_null",
+    "override": true,
+    "monsters": [
+       { "monster": "mon_fo_wanamingo", "freq": 50, "cost_multiplier": 5 },
+       { "monster": "mon_fo_wanamingo_queen", "freq": 5, "cost_multiplier": 10 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_MI-GO",
+    "default": "mon_zeta_alien",
+    "override": true,
+    "monsters": [
+       { "monster": "mon_zeta_alien", "freq": 100, "cost_multiplier": 1 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_FUNGI_FIGHTER",
+    "default": "mon_fo_spore_carrier",
+    "override": true,
+    "monsters": [
+       { "monster": "mon_fo_spore_carrier", "freq": 100, "cost_multiplier": 1 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_LAB",
+    "default": "mon_fo_ghoul_scientist",
+    "override": true,
+    "auto_total": true,
+    "monsters": [
+      { "monster": "mon_fo_ghoul_scientist", "freq": 65, "cost_multiplier": 0 },
+      { "monster": "mon_fo_robobrain", "freq": 15, "cost_multiplier": 0 },
+      { "monster": "mon_fo_gen1_synth", "freq": 33, "cost_multiplier": 0 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_HOUSE",
+    "default": "mon_fallout_ghoul",
+    "override": true,
+    "auto_total": true,
+    "monsters": [
+      { "monster": "mon_fallout_ghoul", "freq": 80, "cost_multiplier": 0 },
+      { "monster": "mon_raider_lite", "freq": 45, "cost_multiplier": 1 },
+      { "monster": "mon_fallout_misterhandy", "freq": 15, "cost_multiplier": 0 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_MALL",
+    "default": "mon_fallout_ghoul",
+    "override": true,
+    "auto_total": true,
+    "monsters": [
+      { "monster": "mon_fallout_ghoul", "freq": 50, "cost_multiplier": 0 },
+      { "monster": "mon_raider_lite", "freq": 20, "cost_multiplier": 1 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_SEWER",
+    "default": "mon_fallout_ghoul",
+    "override": true,
+    "auto_total": true,
+    "monsters": [
+      { "monster": "mon_cave_rat", "freq": 30, "cost_multiplier": 0 },
+      { "monster": "mon_fallout_ghoul", "freq": 30, "cost_multiplier": 1 },
+      { "monster": "mon_scorched", "freq": 50, "cost_multiplier": 5 }
+    ]
+  },
+  {
+    "type": "monstergroup",
+    "name": "GROUP_CAVE",
+    "default": "mon_cave_rat",
+    "override": true,
+    "auto_total": true,
+    "monsters": [
+      { "monster": "mon_cave_rat", "freq": 30, "cost_multiplier": 0 },
+      { "monster": "mon_deathclaw", "freq": 30, "cost_multiplier": 0 }
+    ]
+  }
+]
